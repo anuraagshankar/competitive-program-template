@@ -1,0 +1,7 @@
+a.out
+main
+*.out
+*.exe
+*.o
+tempCodeRunnerFile.cpp
+.DS_Store
